@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @brain0100power because brain4power and all my other names were already taken.
+- 👋 Hi, I’m @brain0100power
 
 
 <!---
